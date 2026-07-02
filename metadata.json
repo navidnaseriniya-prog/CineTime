@@ -1,0 +1,6 @@
+{
+  "name": "CineTime",
+  "description": "Discover movies and TV series, track watch history and manage your personal collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
